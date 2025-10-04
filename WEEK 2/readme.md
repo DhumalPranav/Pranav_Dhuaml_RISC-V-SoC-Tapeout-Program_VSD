@@ -91,13 +91,4 @@ A **System on Chip (SoC)** combines multiple components—CPU, memory, I/O, GPU,
 
 ---
 
-## 📁 Repository Structure
-
-```bash
-11. Fundamentals of SoC Design/
-├── README.md
-├── DAC/
-├── PLL/
-├── RVMYTH/
-└── OUT/
 
